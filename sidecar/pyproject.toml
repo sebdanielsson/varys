@@ -17,7 +17,7 @@ dependencies = [
     "soxr>=1.2.0",
     "silero-vad>=6.3",
     "librosa>=1.0.1",
-    "pydantic-settings>=2.16.3",
+    "pydantic-settings>=2.16.4",
     "sounddevice>=0.5.6",
     "faster-whisper>=1.2.1",
 ]
