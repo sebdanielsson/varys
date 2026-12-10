@@ -4,9 +4,7 @@ on:
   push:
     branches: [main]
 
-permissions:
-  contents: write
-  pull-requests: write
+permissions: {}
 
 # Release Please maintains a "release PR" that bumps the version (app/Varys/Varys.csproj) and
 # CHANGELOG.md from conventional commits. Merging it tags + creates the GitHub release. The build
@@ -20,6 +18,9 @@ permissions:
 # `force-tag-creation: true` makes Release Please push the tag ref explicitly up front.
 jobs:
   release-please:
+    permissions:
+      contents: write
+      pull-requests: write
     runs-on: ubuntu-latest
     outputs:
       release_created: ${{ steps.rp.outputs.release_created }}
@@ -32,6 +33,8 @@ jobs:
 
   # Build the win-x64 MSI + portable zip and attach them to the release Release Please just created.
   build:
+    permissions:
+      contents: write
     needs: release-please
     if: ${{ needs.release-please.outputs.release_created == 'true' }}
     runs-on: windows-latest
