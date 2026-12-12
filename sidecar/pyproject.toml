@@ -26,6 +26,9 @@ dependencies = [
 # this project itself (run it via `uv run python -m transcribe_sidecar`).
 [tool.uv]
 package = false
+# Same age as minimumReleaseAge in the shared Renovate preset, so a lock
+# refresh never picks a release Renovate would refuse.
+exclude-newer = "24 hours"
 
 # Pull PyTorch from the CUDA 12.8 index (Turing sm_75 + Ada). The TDT decoder for
 # parakeet-tdt-0.6b-v3 is not yet in a stable transformers release, so use git main.
