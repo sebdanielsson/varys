@@ -42,7 +42,7 @@ They communicate over **localhost**:
 
 ## Pinned environment facts (verified 2026-06)
 
-- **Python 3.14.8** is pinned exactly via `requires-python` in `sidecar/pyproject.toml`.
+- **Python 3.14.x**, pinned to an exact patch release by `requires-python` in [`sidecar/pyproject.toml`](../sidecar/pyproject.toml), which is the source of truth and is bumped by Renovate. Python is held below 3.15 until onnxruntime (required by faster-whisper) ships cp315 wheels; see the `allowedVersions` rule in [`.github/renovate.json`](../.github/renovate.json).
 - **PyTorch + CUDA 12.8** wheels (`--index-url .../whl/cu128`) — includes
   Turing (`sm_75`) for the work PC's RTX 20-series and Ada for the 4070 Super.
 - **`transformers` from source (git main).** The TDT decoder for
