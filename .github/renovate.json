@@ -29,7 +29,7 @@
       "commitMessagePrefix": "feat(deps)!:"
     },
     {
-      "description": "Hold Python on 3.14.x: onnxruntime (required by faster-whisper) publishes no cp315 wheels yet, so uv.lock cannot resolve on 3.15. Remove this rule once onnxruntime and PyTorch's CUDA index used in sidecar/pyproject.toml both publish cp315 wheels.",
+      "description": "Hold Python on 3.14.x: onnxruntime (required by faster-whisper) publishes no cp315 wheels yet, so uv.lock cannot resolve on 3.15. The cu128 PyTorch index in sidecar/pyproject.toml also stops at cp314. Remove this rule once onnxruntime publishes cp315 wheels and torch and torchaudio have moved to a CUDA 13 index with cp315 builds of both (cu132 or newer, which needs NVIDIA driver 580 or newer).",
       "matchDepNames": ["python"],
       "allowedVersions": "<3.15"
     }
