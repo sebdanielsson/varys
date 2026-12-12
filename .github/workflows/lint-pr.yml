@@ -1,5 +1,7 @@
 name: Lint PR
 
+permissions: {}
+
 on:
   pull_request:
     types: [opened, edited, reopened, synchronize]
