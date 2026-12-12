@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/sebdanielsson/varys/compare/v0.4.0...v0.5.0) (2026-12-12)
+
+
+### Features
+
+* **deps:** update dependency fastapi to &gt;=0.167.0 ([#157](https://github.com/sebdanielsson/varys/issues/157)) ([c378c13](https://github.com/sebdanielsson/varys/commit/c378c136d504a56c203a3f24917a70f4901bcbc3))
+
 ## [0.4.0](https://github.com/sebdanielsson/varys/compare/v0.3.0...v0.4.0) (2026-12-12)
 
 
