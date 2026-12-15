@@ -587,7 +587,7 @@ wheels = [
 
 [[package]]
 name = "librosa"
-version = "1.0.1"
+version = "1.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "decorator" },
@@ -602,9 +602,9 @@ dependencies = [
     { name = "soundfile" },
     { name = "soxr" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ad/f4/133b113a57c2fc2051feb38610ad5c7145f8d9091ab467683c3f18adf4fe/librosa-1.0.1.tar.gz", hash = "sha256:e3ab6451078d76bf8057a8262bc44c23fe3f95105cfed8acb415c3427b72b949", size = 388585, upload-time = "2026-11-12T16:58:33.934Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/81/b0/53c73163652e6271f69168a7d13bf65047785695ff16d1e7a7d3472498ee/librosa-1.1.0.tar.gz", hash = "sha256:2a5139cabd5b33bff3dcc992a6a34a73cfdb0ff46c3ea95856c9734d6a191897", size = 526290, upload-time = "2026-12-14T15:24:34.42Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4c/f6/947283574368245414b3143f329c3c15c298b2ffe185eb08febf0188a49f/librosa-1.0.1-py3-none-any.whl", hash = "sha256:bc26f947ca08307c5ff116b219560372aa340213d7f3cc2cf1f3f02b4e251147", size = 301475, upload-time = "2026-11-12T16:58:27.304Z" },
+    { url = "https://files.pythonhosted.org/packages/b4/14/cb84cd1dd38d82e300a819d951167695a90836af610ac9447ed167dacf9f/librosa-1.1.0-py3-none-any.whl", hash = "sha256:b2be5ae78e6e869a38992314d63afc6355d0500dc371d4f90e0e91518fe5f3d8", size = 392348, upload-time = "2026-12-14T15:24:32.795Z" },
 ]
 
 [[package]]
@@ -1592,7 +1592,7 @@ requires-dist = [
     { name = "fastapi", specifier = ">=0.168.0" },
     { name = "faster-whisper", specifier = ">=1.2.1" },
     { name = "httpx", specifier = ">=0.29.0" },
-    { name = "librosa", specifier = ">=1.0.1" },
+    { name = "librosa", specifier = ">=1.1.0" },
     { name = "numpy", specifier = ">=2.5.5" },
     { name = "pydantic-settings", specifier = ">=2.16.4" },
     { name = "silero-vad", specifier = ">=6.3" },
