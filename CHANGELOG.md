@@ -1,5 +1,38 @@
 # Changelog
 
+## [0.5.0](https://github.com/sebdanielsson/varys/compare/v0.4.0...v0.5.0) (2026-12-26)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** Update dependency setuptools to v84 [SECURITY] ([#177](https://github.com/sebdanielsson/varys/issues/177))
+* **deps:** Update dependency setuptools to v84 [SECURITY] ([#164](https://github.com/sebdanielsson/varys/issues/164))
+
+### Features
+
+* **deps:** update dependency fastapi to &gt;=0.167.0 ([#157](https://github.com/sebdanielsson/varys/issues/157)) ([c378c13](https://github.com/sebdanielsson/varys/commit/c378c136d504a56c203a3f24917a70f4901bcbc3))
+* **deps:** update dependency fastapi to &gt;=0.168.0 ([#162](https://github.com/sebdanielsson/varys/issues/162)) ([4005ca2](https://github.com/sebdanielsson/varys/commit/4005ca276f9f30e1a5c4bf9151e949dfca1903b2))
+* **deps:** update dependency librosa to &gt;=1.1.0 ([#165](https://github.com/sebdanielsson/varys/issues/165)) ([3b4cdc1](https://github.com/sebdanielsson/varys/commit/3b4cdc1c8f0716ec61a1862e0ea48c0fddd25611))
+* **deps:** update dependency markdig to 1.7.0 ([#173](https://github.com/sebdanielsson/varys/issues/173)) ([8b95632](https://github.com/sebdanielsson/varys/commit/8b95632ec23e6617bacf95c9a07d219d9d48a6d4))
+* **deps:** update dependency markdig to 1.8.0 ([#175](https://github.com/sebdanielsson/varys/issues/175)) ([c319b65](https://github.com/sebdanielsson/varys/commit/c319b652163831dfcb6f514b6aded5a1848227b2))
+* **deps:** update dependency microsoft.windows.sdk.buildtools.winapp to 0.9.0 ([#179](https://github.com/sebdanielsson/varys/issues/179)) ([b996d37](https://github.com/sebdanielsson/varys/commit/b996d37e48492b6ef9e9c80800a556dce86e22b4))
+* **deps:** Update dependency setuptools to v84 [SECURITY] ([#164](https://github.com/sebdanielsson/varys/issues/164)) ([10a6162](https://github.com/sebdanielsson/varys/commit/10a6162223ebf0db889068190540f2e4d1d42673))
+* **deps:** Update dependency setuptools to v84 [SECURITY] ([#177](https://github.com/sebdanielsson/varys/issues/177)) ([adf9186](https://github.com/sebdanielsson/varys/commit/adf91867c65381573c92a42c37157f6ee3d1e467))
+* **deps:** update dependency uvicorn to &gt;=0.57.0 ([#166](https://github.com/sebdanielsson/varys/issues/166)) ([36972e3](https://github.com/sebdanielsson/varys/commit/36972e3780a3554db44d3199ccf78d2d0a05c8c4))
+* **deps:** update dependency uvicorn to &gt;=0.58.0 ([#169](https://github.com/sebdanielsson/varys/issues/169)) ([f0b6918](https://github.com/sebdanielsson/varys/commit/f0b691846cdb91ffff185ca71bc0f87d78ae3b83))
+
+
+### Bug Fixes
+
+* **deps:** update dependency fastapi to &gt;=0.168.1 ([#167](https://github.com/sebdanielsson/varys/issues/167)) ([b1cc138](https://github.com/sebdanielsson/varys/commit/b1cc138a07702218c923c526fc947e640abdf017))
+* **deps:** update dependency fastapi to &gt;=0.168.2 ([#170](https://github.com/sebdanielsson/varys/issues/170)) ([1a7e1dc](https://github.com/sebdanielsson/varys/commit/1a7e1dc6e7006ba742f5e03c0fcd65c87fe38d59))
+* **deps:** update dependency fastapi to &gt;=0.168.3 ([#171](https://github.com/sebdanielsson/varys/issues/171)) ([7200c64](https://github.com/sebdanielsson/varys/commit/7200c646910edf3fab9ac385f2def6948fd2991c))
+* **deps:** update dependency fastapi to &gt;=0.168.4 ([#178](https://github.com/sebdanielsson/varys/issues/178)) ([6894999](https://github.com/sebdanielsson/varys/commit/68949990fb8b5a21036531388a2a750337ebe441))
+* **deps:** update dependency fastapi to &gt;=0.168.5 ([#180](https://github.com/sebdanielsson/varys/issues/180)) ([d3f40f5](https://github.com/sebdanielsson/varys/commit/d3f40f53c1fd1b2b0a7da423cbf862dcb7e85b1b))
+* **deps:** update dependency markdig to 1.7.1 ([#174](https://github.com/sebdanielsson/varys/issues/174)) ([850ee74](https://github.com/sebdanielsson/varys/commit/850ee74b7a4cff9419cb735ebd26e17417fbed75))
+* **deps:** update googleapis/release-please-action action to v5.0.3 ([#168](https://github.com/sebdanielsson/varys/issues/168)) ([fe7a219](https://github.com/sebdanielsson/varys/commit/fe7a219972f151c4e71f679626a03945c256d083))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([#172](https://github.com/sebdanielsson/varys/issues/172)) ([8c5cf2a](https://github.com/sebdanielsson/varys/commit/8c5cf2ae08bf5728c6034a470af10d4d555ddb48))
+
 ## [0.4.0](https://github.com/sebdanielsson/varys/compare/v0.3.0...v0.4.0) (2026-12-12)
 
 
